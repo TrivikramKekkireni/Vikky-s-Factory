@@ -89,7 +89,7 @@ export const PRODUCTS = [
     hero3dKey: "mask",
     isNew: true,
     bestseller: false,
-    image: "/products/clay-mask.jpg",
+    image: `${import.meta.env.BASE_URL}products/clay-mask.jpg`,
     description: "Whipped rose-kaolin and French clay that gently decongests pores while keeping skin soft, plush, and never chalky.",
     ingredients: ["French rose kaolin clay", "Hibiscus flower acid", "Chamomile butter"],
     howToUse: "Smooth an even veil over clean, dry skin once or twice a week. Leave for 8–10 minutes and rinse with warm water."
@@ -108,7 +108,7 @@ export const PRODUCTS = [
     hero3dKey: null,
     isNew: true,
     bestseller: false,
-    image: "/products/mist-toner.jpg",
+    image: `${import.meta.env.BASE_URL}products/mist-toner.jpg`,
     description: "An ultra-fine micro-mist packed with soothing botanical hydrosols to drench skin between steps or revive makeup midday.",
     ingredients: ["Centella asiatica water", "Cucumber hydrosol", "Beta-glucan"],
     howToUse: "Hold 8 inches away and spritz generously after cleansing or anytime skin craves a calm burst of dew."
@@ -127,7 +127,7 @@ export const PRODUCTS = [
     hero3dKey: null,
     isNew: false,
     bestseller: true,
-    image: "/products/eye-cream.jpg",
+    image: `${import.meta.env.BASE_URL}products/eye-cream.jpg`,
     description: "A cooling, pillow-soft ceramic jar of peptides and caffeine designed to brighten dark shadows and smooth delicate under-eye lines.",
     ingredients: ["Bio-active tripeptides", "Green coffee caffeine", "Meadowfoam seed oil"],
     howToUse: "Use the included gold spatula to lift a tiny rice-grain amount and tap gently around the orbital bone."
